@@ -1,0 +1,27 @@
+# Local productions and private source media
+/analysis/
+/build/
+/modern/
+/output/
+/tmp/
+/.mscbackup/
+/*.mid
+/*.mscz
+/*.mp3
+/*.mp4
+/*.crdownload
+
+# Python and local recording sessions
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+.venv/
+/dist/
+/my-song/
+/takes/
+/performance/
+/final-audio/
+/client.args
+*.local.args
